@@ -79,7 +79,7 @@ object AppConfig {
      * The app checks it for a newer version. Leave it empty to turn the
      * check off.
      */
-    const val GITHUB_REPO = "YOUR-USERNAME/DrivePulse"
+    const val GITHUB_REPO =  "allenchrist/Android-App-Narrow-Road-Hardware"
 
     /** The APK's file name in each release (the workflow names it this). */
     const val UPDATE_APK_NAME = "DrivePulse.apk"
