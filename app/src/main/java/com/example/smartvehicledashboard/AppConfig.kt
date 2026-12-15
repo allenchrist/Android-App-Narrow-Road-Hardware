@@ -81,6 +81,7 @@ object AppConfig {
      */
     const val GITHUB_REPO =  "allenchrist/Android-App-Narrow-Road-Hardware"
 
+
     /** The APK's file name in each release (the workflow names it this). */
     const val UPDATE_APK_NAME = "DrivePulse.apk"
 
